@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# PyInstaller build artifacts (users can rebuild via build.bat or download from Releases)
+build/
+dist/
+*.spec
+
+# Local offline runtime state & personal scan/clean logs (NEVER commit)
+data/
+settings.json
+keep_list.json
+history.json
+*.tmp
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
